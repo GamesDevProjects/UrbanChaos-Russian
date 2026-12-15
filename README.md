@@ -1,5 +1,9 @@
 # Urban Chaos — русская локализация
 
+> Я **@!!ex**, 20 лет в геймдеве. Сейчас занимаюсь восстановлением старых игр. Перед вами один из таких проектов.
+>
+> Если интересно помочь, следить за работой или поддержать: [YouTube](https://www.youtube.com/@ggamesdev) · [VK](https://vk.com/gamesdev_ab) · [Boosty](https://boosty.to/gamesdev) · [Все проекты на GitHub](https://github.com/GamesDevProjects)
+
 Полный русский перевод и озвучка Urban Chaos (1999) для [OpenChaos](https://github.com/UltimaBeaR/OpenChaos), открытого порта игры на современные системы.
 
 - Переведены все тексты: меню, брифинги, сообщения миссий, реплики прохожих.
@@ -41,7 +45,7 @@ git clone https://github.com/GamesDevProjects/UrbanChaos-Russian.git russian
 
 Перевод и озвучка сделаны с нуля, без использования старых пиратских переводов. Голоса созданы в ElevenLabs. Звук оригинала мод не содержит.
 
-Сделано проектом GamesDev вместе с [AIDE](https://get-aide.org). Поддержать работу: https://boosty.to/gamesdev
+Сделано проектом GamesDev. Поддержать работу: https://boosty.to/gamesdev
 
 Шрифты построены на Finlandica Headline и Fira Sans Extra Condensed. Оба распространяются по SIL Open Font License, тексты лицензий лежат в `LICENSE-fonts/`.
 
