@@ -33,7 +33,7 @@ git clone https://github.com/GamesDevProjects/UrbanChaos-Russian.git russian
 
 Обновление — `git pull` в папке `russian`.
 
-Дальше в игре: **Options → Options → Language → RUSSIAN**, нажмите Okay и перезапустите игру.
+Дальше в игре: **Options → Language → RUSSIAN**, затем выберите **Apply and restart** — игра сама перезапустится уже на русском.
 
 Текст меняется только после рестарта миссии: загрузка из сохранения покажет старый текст.
 
@@ -51,4 +51,4 @@ git clone https://github.com/GamesDevProjects/UrbanChaos-Russian.git russian
 
 ---
 
-*English:* a complete Russian translation and voice-over of Urban Chaos for OpenChaos. You need your own copy of the game and an OpenChaos build with localization support (https://github.com/GamesDevProjects/OpenChaos/releases/latest). Clone or unpack this repository into `localizations/russian`, then choose RUSSIAN under Options → Options → Language and restart.
+*English:* a complete Russian translation and voice-over of Urban Chaos for OpenChaos. You need your own copy of the game and an OpenChaos build with localization support (https://github.com/GamesDevProjects/OpenChaos/releases/latest). Clone or unpack this repository into `localizations/russian`, then choose RUSSIAN under Options → Language and confirm Apply and restart.
