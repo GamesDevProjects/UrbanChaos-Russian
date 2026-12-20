@@ -47,8 +47,15 @@ git clone https://github.com/GamesDevProjects/UrbanChaos-Russian.git russian
 
 Сделано проектом GamesDev. Поддержать работу: https://boosty.to/gamesdev
 
-Шрифты построены на Finlandica Headline и Fira Sans Extra Condensed. Оба распространяются по SIL Open Font License, тексты лицензий лежат в `LICENSE-fonts/`.
+## Лицензия
+
+- **Перевод (`strings.tsv`) и озвучка (`voice/`):** распространяются по лицензии [CC BY-NC-SA 4.0](LICENSE) (указание авторства, некоммерческое использование, сохранение условий).
+- **Шрифты (`font2d.*`, `menufont.*`):** построены на Finlandica Headline и Fira Sans Extra Condensed и распространяются по SIL Open Font License 1.1 (тексты лицензий в `LICENSE-fonts/`).
+- **Коммерческое использование:** если вы хотите использовать локализацию в коммерческом проекте (например, в официальном издании или платном релизе), напишите на alexander@basov.link для получения отдельной лицензии.
+- **Вклад (Pull Requests):** отправляя pull request в этот репозиторий, вы соглашаетесь, что ваш вклад распространяется под лицензией CC BY-NC-SA 4.0, и предоставляете владельцу репозитория бессрочное неисключительное право использовать, изменять и распространять его, в том числе в коммерческих целях и на условиях отдельных лицензий.
 
 ---
 
 *English:* a complete Russian translation and voice-over of Urban Chaos for OpenChaos. You need your own copy of the game and an OpenChaos build with localization support (https://github.com/GamesDevProjects/OpenChaos/releases/latest). Clone or unpack this repository into `localizations/russian`, then choose RUSSIAN under Options → Language and confirm Apply and restart.
+
+*License:* the translation (`strings.tsv`) and voice-over (`voice/`) are licensed under [CC BY-NC-SA 4.0](LICENSE); fonts are licensed under SIL OFL 1.1 (`LICENSE-fonts/`). For commercial licensing inquiries, contact alexander@basov.link. By submitting a pull request to this repository, you agree that your contribution is licensed under CC BY-NC-SA 4.0 and grant the repository owner a perpetual, non-exclusive license to use, modify, and distribute it, including for commercial purposes and under separate license terms.
