@@ -258,214 +258,13 @@ DISCARD THE PROGRESS MADE SINCE.	С ТЕХ ПОР БУДЕТ ПОТЕРЯНО.	o
 THE CAMPAIGN PROGRESS IN THIS QUICK SAVE IS	ПРОГРЕСС КАМПАНИИ В ЭТОМ БЫСТРОМ СОХРАНЕНИИ	own
 DIFFERENT FROM YOUR CURRENT PROGRESS. LOADING IT	НЕ СОВПАДАЕТ С ТЕКУЩИМ. ПРИ ЗАГРУЗКЕ ТЕКУЩИЙ	own
 REPLACES YOUR CURRENT PROGRESS WITH THE SAVED ONE.	ПРОГРЕСС БУДЕТ ЗАМЕНЁН СОХРАНЁННЫМ.	own
-Help	Справка	own
-CONTROLS	УПРАВЛЕНИЕ	own
-MOVEMENT	ПЕРЕДВИЖЕНИЕ	own
-COMBAT	БОЙ	own
-WEAPONS	ОРУЖИЕ	own
-DRIVING	ВОЖДЕНИЕ	own
-OTHER	РАЗНОЕ	own
-{kb_space} - Jump.	{kb_space} - Прыжок.	own
 Language	Язык	own
 Restart to apply	Нужен перезапуск игры	own
 Apply and restart	Применить и перезапустить	own
 Page	Страница	own
 Bonus mission unlocked!	Открыта бонусная миссия!	own
-Every button used during gameplay. Menu controls are not listed here.	Все кнопки, которые используются в игре. Управление в меню здесь не описано.	own
-GENERAL	ОБЩЕЕ	own
-{ms_move} - Look around - rotates the camera.	{ms_move} - Обзор: поворот камеры.	own
-{kb_esc} - Pause.	{kb_esc} - Пауза.	own
 ON FOOT	ПЕШКОМ	own
-{ms_lmb} - Attack or shoot.	{ms_lmb} - Удар или выстрел.	own
-{ms_rmb} - Kick.	{ms_rmb} - Удар ногой.	own
-{kb_w}{kb_a}{kb_s}{kb_d} - Move and run.	{kb_w}{kb_a}{kb_s}{kb_d} - Движение и бег.	own
-{kb_shift} - Sprint.	{kb_shift} - Спринт.	own
-{kb_ctrl} - Slow walk and rolls.	{kb_ctrl} - Медленный шаг и перекаты.	own
-{kb_f} - Action: get into a car, pick up items, search bodies, arrest, and interact with the world. Switch target in a fight.	{kb_f} - Действие: сесть в машину, подобрать предмет, обыскать тело, задержать, взаимодействовать с окружением. В бою - смена цели.	own
-{kb_c} - Stealth.	{kb_c} - Скрытное передвижение.	own
-{kb_e} - Zoom in to look around; back-step while moving.	{kb_e} - Обзор с приближением; на ходу - пятиться.	own
-CHANGING WEAPONS	СМЕНА ОРУЖИЯ	own
-{ms_mmb} - Switch to the next weapon.	{ms_mmb} - Следующее оружие.	own
-{ms_wheel} - Cycle through your weapons.	{ms_wheel} - Перебор оружия.	own
-{kb_1} - Pistol.	{kb_1} - Пистолет.	own
-{kb_2} - M16.	{kb_2} - M16.	own
-{kb_3} - Shotgun.	{kb_3} - Дробовик.	own
-{kb_4} - Grenade.	{kb_4} - Граната.	own
-{kb_backtick} - Put a drawn gun away, or switch melee: fists, bat, knife.	{kb_backtick} - Убрать огнестрельное оружие или переключить ближний бой: кулаки, бита, нож.	own
-IN A CAR	В МАШИНЕ	own
-{kb_w} - Accelerate.	{kb_w} - Газ.	own
-{kb_s} - Reverse.	{kb_s} - Задний ход.	own
-{kb_a}{kb_d} - Steering.	{kb_a}{kb_d} - Повороты.	own
-{kb_space} - Brake.	{kb_space} - Тормоз.	own
-{kb_e} - Siren.	{kb_e} - Сирена.	own
-{kb_f} - Get out of the car.	{kb_f} - Выйти из машины.	own
-MOVING	ХОДЬБА И БЕГ	own
-Run with {kb_w}{kb_a}{kb_s}{kb_d}; hold {kb_shift} while running to sprint.	Для бега используйте {kb_w}{kb_a}{kb_s}{kb_d}; чтобы перейти на спринт, на бегу удерживайте {kb_shift}.	own
-Hold {kb_ctrl} to walk slowly and quietly.	Удерживайте {kb_ctrl}, чтобы идти медленно и тихо.	own
-Hold {kb_e} and push back to walk backwards while still facing front; pushing forward is ignored.	Удерживайте {kb_e} и задайте направление назад, чтобы пятиться; вперёд в этом режиме идти нельзя.	own
 CAMERA	КАМЕРА	own
-Move {ms_move} to rotate the camera. Movement is camera-relative: Darci runs in the direction you push relative to the camera, so swinging the camera steers her as she goes. From a standstill, hold {kb_e} to zoom in for a closer look.	Двигайте {ms_move}, чтобы поворачивать камеру. Направление задаётся относительно камеры: Дарси бежит туда, куда вы указываете с точки зрения камеры, так что поворот камеры на бегу меняет её курс. Стоя на месте, удерживайте {kb_e}, чтобы приблизить камеру и осмотреться.	own
-JUMPING	ПРЫЖКИ	own
-Tap {kb_space} to jump, on the spot or along your run. Jump while backing away to do a backflip.	Нажмите {kb_space}, чтобы прыгнуть - на месте или с разбега. Если прыгнуть, пятясь, Дарси сделает сальто назад.	own
-CLIMBING	ЛАЗАНИЕ	own
-Jump at a ledge to grab on if you reach it; tap {kb_space} again to climb up, or edge left and right while hanging.	Прыгните к уступу - если достанете, Дарси за него ухватится; нажмите {kb_space} ещё раз, чтобы забраться наверх, или перемещайтесь влево и вправо, пока она висит.	own
-To climb up, just walk into a ladder. To climb down, walk up to it and press {kb_f}. Once on, push forward or back to go up or down.	Чтобы подняться по лестнице, просто идите прямо на неё. Чтобы спуститься, подойдите к ней и нажмите {kb_f}. На лестнице задайте направление вперёд или назад, чтобы лезть вверх или вниз.	own
-Jump onto a wire, often strung between buildings, and Darci catches it and slides down.	Прыгните на трос (их часто натягивают между зданиями) - Дарси ухватится за него и съедет вниз.	own
-ROLLING	ПЕРЕКАТЫ	own
-While moving, tap {kb_ctrl} with a direction to roll that way.	На ходу удерживайте направление и нажмите {kb_ctrl}, чтобы сделать перекат в ту сторону.	own
-STEALTH	СКРЫТНОСТЬ	own
-From a standstill, hold {kb_c} to crouch; then move to crawl on all fours and stay out of sight.	Стоя на месте, удерживайте {kb_c}, чтобы присесть; затем двигайтесь, чтобы ползти на четвереньках и не попадаться на глаза.	own
-WALL HUG	У СТЕНЫ	own
-Press {kb_f} against a wall to flatten against it and edge along, left or right.	Нажмите {kb_f} у стены, чтобы прижаться к ней и двигаться вдоль неё влево или вправо.	own
-FIGHTING STANCE	БОЕВАЯ СТОЙКА	own
-Darci drops into a fighting stance by herself whenever a close fight starts. In it she stays focused on one enemy - switch target with {kb_f}. You can't just run out of a fight: roll to break away - any roll drops the stance, and in a fight you can roll with {kb_ctrl} or {kb_space} as long as you hold a direction. Drawing a gun mid-fight also drops the stance (a bat or knife does not).	Как только начинается ближний бой, Дарси сама встаёт в боевую стойку. В стойке она сосредоточена на одном противнике; цель меняется нажатием {kb_f}. Просто убежать из драки не получится: чтобы вырваться, сделайте перекат. Любой перекат сбрасывает стойку, а в бою перекат выполняется нажатием {kb_ctrl} или {kb_space}, если при этом удерживать направление. Если в драке достать огнестрельное оружие, стойка тоже сбрасывается (бита или нож её не сбрасывают).	own
-STRIKES AND COMBOS	УДАРЫ И КОМБИНАЦИИ	own
-Attack with {ms_lmb} (hands) or {ms_rmb} (feet). Time the next press near the end of each swing, or alternate the two, to chain a combo. In the stance, hold a direction with {ms_rmb} to kick that way. A bat or knife attacks with {ms_lmb}, and you can still kick.	Бейте {ms_lmb} (руками) или {ms_rmb} (ногами). Нажимайте следующую кнопку ближе к концу замаха или чередуйте их, чтобы провести комбинацию. В стойке удерживайте направление и нажмите {ms_rmb}, чтобы ударить ногой в ту сторону. С битой или ножом атака - {ms_lmb}, а бить ногами по-прежнему можно.	own
-GRAPPLE	ЗАХВАТ	own
-Press {ms_lmb} while moving into an enemy right in front of you to grab them. From the hold, {ms_lmb} throws them down to the ground, or {ms_rmb} knees them, up to twice if you are quick. Darci then lets go.	Нажмите {ms_lmb}, двигаясь на противника прямо перед собой, чтобы схватить его. Из захвата {ms_lmb} - бросок на землю, а {ms_rmb} - удар коленом, до двух раз, если успеете. После этого Дарси отпускает противника.	own
-DODGE	УКЛОНЕНИЕ	own
-Push back as an enemy attacks and Darci ducks under the blow; hold back to stay low. Kick while ducking to sweep nearby enemies off their feet.	Задайте направление назад, когда противник бьёт, и Дарси пригнётся, уходя от удара; удерживайте направление назад, чтобы оставаться внизу. Удар ногой из этого положения сбивает с ног противников рядом.	own
-RUNNING MOVES	ПРИЁМЫ НА БЕГУ	own
-Press {ms_rmb} while running for a sliding kick that knocks down anyone you slide into. Jump while running and press {ms_rmb} in the air for a flying kick.	Нажмите {ms_rmb} на бегу, чтобы сделать подкат: он сбивает с ног всех, на кого Дарси налетит. Прыгните с разбега и нажмите {ms_rmb} в воздухе, чтобы ударить ногой в прыжке.	own
-DOWNED ENEMIES	ПОВЕРЖЕННЫЕ ПРОТИВНИКИ	own
-Stand over an enemy you have knocked down, while they are still alive, and press {kb_f} to arrest them. Facing a downed enemy up close, press {ms_rmb} to stomp them.	Встаньте над сбитым с ног противником, пока он ещё жив, и нажмите {kb_f}, чтобы задержать его. Стоя вплотную лицом к лежащему противнику, нажмите {ms_rmb}, чтобы припечатать его ногой.	own
-SHOOTING	СТРЕЛЬБА	own
-With a gun out, fire with {ms_lmb}. Darci shoots wherever she is facing; she locks onto people and certain objects near her line of sight so the shot connects. You can fire on the move as well as standing still. {ms_lmb} fires one shot from the pistol or shotgun; hold it with the M16 for automatic fire.	Достав оружие, стреляйте нажатием {ms_lmb}. Дарси стреляет туда, куда смотрит, и сама наводится на людей и некоторые предметы рядом с линией взгляда, чтобы попасть. Стрелять можно и на ходу, и стоя на месте. {ms_lmb} делает один выстрел из пистолета или дробовика; с M16 удерживайте кнопку, чтобы стрелять очередями.	own
-RELOADING AND AMMO	ПЕРЕЗАРЯДКА И ПАТРОНЫ	own
-When a gun runs dry the next {ms_lmb} reloads a spare magazine instead of firing - press again to shoot. When a weapon is completely out, Darci switches to your best remaining weapon with ammo, or to bare hands if nothing is left. Spare ammo and dropped guns are picked up automatically as you walk over them.	Когда магазин пуст, следующее нажатие {ms_lmb} перезаряжает оружие вместо выстрела; нажмите ещё раз, чтобы выстрелить. Когда патроны кончаются совсем, Дарси переключается на лучшее из оставшегося оружия с патронами, а если ничего не осталось - на кулаки. Запасные патроны и брошенное оружие подбираются сами, стоит пройти по ним.	own
-GRENADE	ГРАНАТА	own
-With the grenade selected, dotted lines show where it will land. Press {ms_lmb} once to pull the pin - a countdown appears by the grenade icon - and {ms_lmb} again to throw it. It goes off when the timer reaches zero, wherever it is - with the right timing you can make it burst in mid-air.	Когда выбрана граната, пунктир показывает, куда она упадёт. Нажмите {ms_lmb} один раз, чтобы выдернуть чеку (у значка гранаты пойдёт обратный отсчёт), и ещё раз {ms_lmb}, чтобы бросить. Граната взрывается, когда отсчёт доходит до нуля, где бы она ни была; рассчитав время, её можно подорвать прямо в воздухе.	own
-DRAWING AND SWITCHING	ВЫБОР ОРУЖИЯ	own
-Pick a gun directly with {kb_1} (pistol), {kb_2} (M16), {kb_3} (shotgun) or {kb_4} (grenade). {kb_backtick} puts a drawn gun away to bare hands, or cycles your melee - fists, bat, knife. {ms_wheel} steps through every weapon you are carrying one at a time. {ms_mmb} switches to the next weapon.	Оружие выбирается напрямую: {kb_1} - пистолет, {kb_2} - M16, {kb_3} - дробовик, {kb_4} - граната. {kb_backtick} убирает огнестрельное оружие (Дарси остаётся с голыми руками) или переключает ближний бой: кулаки, бита, нож. {ms_wheel} по очереди перебирает всё оружие, что у вас есть. {ms_mmb} переключает на следующее оружие.	own
-GETTING IN	ПОСАДКА	own
-Walk up to a car and press {kb_f} to get in; press {kb_f} again to get out. Some cars are locked and will not open. To take a car that already has a driver, stand in front of it and shoot it - the driver may get out, and then you can get in.	Подойдите к машине и нажмите {kb_f}, чтобы сесть в неё; нажмите {kb_f} ещё раз, чтобы выйти. Некоторые машины заперты и не открываются. Чтобы забрать машину, у которой уже есть водитель, встаньте перед ней и выстрелите по ней: водитель может выйти, и тогда машина ваша.	own
-{kb_w} accelerates and {kb_s} reverses, which also slows you when you are rolling forward. Steer with {kb_a} and {kb_d}, and swing the camera around the car with {ms_move}. A car blows up once it takes enough damage, so get out before a wreck goes up.	{kb_w} - газ, {kb_s} - задний ход; пока машина катится вперёд, он её притормаживает. Рулите с помощью {kb_a} и {kb_d}, а камеру вокруг машины поворачивайте с помощью {ms_move}. Получив достаточно повреждений, машина взрывается, так что вовремя выбирайтесь из развалюхи.	own
-BRAKE	ТОРМОЗ	own
-{kb_space} is the brake. At speed it bites hard and throws the car into a slide toward the way you are steering - handy for police-style turns. It never reverses; to back up, use {kb_s}.	{kb_space} - тормоз. На скорости он схватывает резко и бросает машину в занос в ту сторону, куда вы поворачиваете: так удобно делать полицейские развороты. Задний ход он не включает; чтобы сдать назад, используйте {kb_s}.	own
-SIREN	СИРЕНА	own
-On emergency vehicles - police cars and ambulances - press {kb_e} to switch the siren and beacon on and off.	В машинах экстренных служб (полицейских и скорой помощи) нажмите {kb_e}, чтобы включить или выключить сирену и мигалку.	own
-SEARCHING BODIES	ОБЫСК ТЕЛ	own
-Hold {kb_f} over a body to search it - a progress bar fills and you may pull out whatever they were carrying, such as a weapon or ammo. Most of the time there is nothing.	Удерживайте {kb_f} над телом, чтобы обыскать его: заполнится шкала, и, может быть, вы найдёте то, что было при нём, например оружие или патроны. Чаще всего там ничего нет.	own
-DOORS AND SWITCHES	ДВЕРИ И КНОПКИ	own
-Press {kb_f} at a wall button to push it - these usually open doors. The round valve handles you find also turn with {kb_f}; some do nothing, others matter in a mission.	Подойдите к кнопке на стене и нажмите {kb_f}, чтобы привести её в действие: обычно такие кнопки открывают двери. Круглые вентили тоже поворачиваются нажатием {kb_f}; одни ничего не делают, другие нужны по заданию.	own
-TALKING	РАЗГОВОРЫ	own
-Press {kb_f} next to a person to hear what they have to say - Darci stops to listen for a moment.	Нажмите {kb_f} рядом с человеком, чтобы узнать, что он скажет: Дарси ненадолго остановится и выслушает его.	own
-HEALTH PACKS	АПТЕЧКИ	own
-Press {kb_f} beside a medkit to use it; Darci only takes it if she is not at full health.	Нажмите {kb_f} рядом с аптечкой, чтобы воспользоваться ею; Дарси возьмёт её, только если здоровье не полное.	own
-BENCHES	СКАМЕЙКИ	own
-Back up to a bench - hold {kb_e} and push back - and Darci sits down on her own.	Подойдите к скамейке спиной (удерживайте {kb_e} и задайте направление назад), и Дарси сама сядет.	own
-RIDING ON CARS	НА КРЫШЕ МАШИНЫ	own
-Jump onto a car with {kb_space} and you can ride on its roof - if someone else is driving, it carries you along as it goes.	Запрыгните на машину нажатием {kb_space}, и можно ехать на крыше: если за рулём кто-то есть, машина повезёт вас с собой.	own
-PICKUPS	ПРЕДМЕТЫ	own
-Some items scattered around the city raise Darci's abilities - just walk over one to grab it. You can also pick up an empty can with {kb_f} and throw it with {ms_lmb}, like a grenade.	Некоторые предметы, разбросанные по городу, повышают характеристики Дарси: чтобы взять такой, просто пройдите по нему. Ещё можно подобрать пустую банку нажатием {kb_f} и бросить её нажатием {ms_lmb}, как гранату.	own
-{xb_rs} - Look around - rotates the camera.	{xb_rs} - Обзор: поворот камеры.	own
-{xb_start} - Pause.	{xb_start} - Пауза.	own
-{xb_rt} - Attack or shoot.	{xb_rt} - Удар или выстрел.	own
-{xb_rb} - Kick.	{xb_rb} - Удар ногой.	own
-{xb_ls} - Move and run.	{xb_ls} - Движение и бег.	own
-{xb_a} - Jump.	{xb_a} - Прыжок.	own
-{xb_b} - Sprint.	{xb_b} - Спринт.	own
-{xb_lt} - Slow walk and rolls.	{xb_lt} - Медленный шаг и перекаты.	own
-{xb_x} - Action: get into a car, pick up items, search bodies, arrest, and interact with the world. Switch target in a fight.	{xb_x} - Действие: сесть в машину, подобрать предмет, обыскать тело, задержать, взаимодействовать с окружением. В бою - смена цели.	own
-{xb_y} - Stealth.	{xb_y} - Скрытное передвижение.	own
-{xb_lb} - Zoom in to look around; back-step while moving.	{xb_lb} - Обзор с приближением; на ходу - пятиться.	own
-{xb_rs_press} - Switch to the next weapon.	{xb_rs_press} - Следующее оружие.	own
-{xb_rs_press}+{xb_dpad_up} / {xb_rs_press}+{xb_dpad_down} - Cycle through your weapons.	{xb_rs_press}+{xb_dpad_up} / {xb_rs_press}+{xb_dpad_down} - Перебор оружия.	own
-{xb_dpad_up} - Pistol.	{xb_dpad_up} - Пистолет.	own
-{xb_dpad_left} - M16.	{xb_dpad_left} - M16.	own
-{xb_dpad_right} - Shotgun.	{xb_dpad_right} - Дробовик.	own
-{xb_dpad_up}+{xb_dpad_right} - Grenade.	{xb_dpad_up}+{xb_dpad_right} - Граната.	own
-{xb_dpad_down} - Put a drawn gun away, or switch melee: fists, bat, knife.	{xb_dpad_down} - Убрать огнестрельное оружие или переключить ближний бой: кулаки, бита, нож.	own
-{xb_rt} - Accelerate.	{xb_rt} - Газ.	own
-{xb_lt} - Reverse.	{xb_lt} - Задний ход.	own
-{xb_ls} - Steering.	{xb_ls} - Повороты.	own
-{xb_lb} - Brake.	{xb_lb} - Тормоз.	own
-{xb_y} - Siren.	{xb_y} - Сирена.	own
-{xb_x} - Get out of the car.	{xb_x} - Выйти из машины.	own
-Run with the {xb_ls}; hold {xb_b} while running to sprint.	Для бега используйте {xb_ls}; чтобы перейти на спринт, на бегу удерживайте {xb_b}.	own
-Hold {xb_lt} to walk slowly and quietly.	Удерживайте {xb_lt}, чтобы идти медленно и тихо.	own
-Hold {xb_lb} and push back to walk backwards while still facing front; pushing forward is ignored.	Удерживайте {xb_lb} и задайте направление назад, чтобы пятиться; вперёд в этом режиме идти нельзя.	own
-Move the {xb_rs} to rotate the camera. Movement is camera-relative: Darci runs in the direction you push relative to the camera, so swinging the camera steers her as she goes. From a standstill, hold {xb_lb} to zoom in for a closer look.	Двигайте {xb_rs}, чтобы поворачивать камеру. Направление задаётся относительно камеры: Дарси бежит туда, куда вы указываете с точки зрения камеры, так что поворот камеры на бегу меняет её курс. Стоя на месте, удерживайте {xb_lb}, чтобы приблизить камеру и осмотреться.	own
-Tap {xb_a} to jump, on the spot or along your run. Jump while backing away to do a backflip.	Нажмите {xb_a}, чтобы прыгнуть - на месте или с разбега. Если прыгнуть, пятясь, Дарси сделает сальто назад.	own
-Jump at a ledge to grab on if you reach it; tap {xb_a} again to climb up, or edge left and right while hanging.	Прыгните к уступу - если достанете, Дарси за него ухватится; нажмите {xb_a} ещё раз, чтобы забраться наверх, или перемещайтесь влево и вправо, пока она висит.	own
-To climb up, just walk into a ladder. To climb down, walk up to it and press {xb_x}. Once on, push forward or back to go up or down.	Чтобы подняться по лестнице, просто идите прямо на неё. Чтобы спуститься, подойдите к ней и нажмите {xb_x}. На лестнице задайте направление вперёд или назад, чтобы лезть вверх или вниз.	own
-While moving, tap {xb_lt} with a direction to roll that way.	На ходу удерживайте направление и нажмите {xb_lt}, чтобы сделать перекат в ту сторону.	own
-From a standstill, hold {xb_y} to crouch; then move to crawl on all fours and stay out of sight.	Стоя на месте, удерживайте {xb_y}, чтобы присесть; затем двигайтесь, чтобы ползти на четвереньках и не попадаться на глаза.	own
-Press {xb_x} against a wall to flatten against it and edge along, left or right.	Нажмите {xb_x} у стены, чтобы прижаться к ней и двигаться вдоль неё влево или вправо.	own
-Darci drops into a fighting stance by herself whenever a close fight starts. In it she stays focused on one enemy - switch target with {xb_x}. You can't just run out of a fight: roll to break away - any roll drops the stance, and in a fight you can roll with {xb_lt} or {xb_a} as long as you hold a direction. Drawing a gun mid-fight also drops the stance (a bat or knife does not).	Как только начинается ближний бой, Дарси сама встаёт в боевую стойку. В стойке она сосредоточена на одном противнике; цель меняется нажатием {xb_x}. Просто убежать из драки не получится: чтобы вырваться, сделайте перекат. Любой перекат сбрасывает стойку, а в бою перекат выполняется нажатием {xb_lt} или {xb_a}, если при этом удерживать направление. Если в драке достать огнестрельное оружие, стойка тоже сбрасывается (бита или нож её не сбрасывают).	own
-Attack with {xb_rt} (hands) or {xb_rb} (feet). Time the next press near the end of each swing, or alternate the two, to chain a combo. In the stance, hold a direction with {xb_rb} to kick that way. A bat or knife attacks with {xb_rt}, and you can still kick.	Бейте {xb_rt} (руками) или {xb_rb} (ногами). Нажимайте следующую кнопку ближе к концу замаха или чередуйте их, чтобы провести комбинацию. В стойке удерживайте направление и нажмите {xb_rb}, чтобы ударить ногой в ту сторону. С битой или ножом атака - {xb_rt}, а бить ногами по-прежнему можно.	own
-Press {xb_rt} while moving into an enemy right in front of you to grab them. From the hold, {xb_rt} throws them down to the ground, or {xb_rb} knees them, up to twice if you are quick. Darci then lets go.	Нажмите {xb_rt}, двигаясь на противника прямо перед собой, чтобы схватить его. Из захвата {xb_rt} - бросок на землю, а {xb_rb} - удар коленом, до двух раз, если успеете. После этого Дарси отпускает противника.	own
-Press {xb_rb} while running for a sliding kick that knocks down anyone you slide into. Jump while running and press {xb_rb} in the air for a flying kick.	Нажмите {xb_rb} на бегу, чтобы сделать подкат: он сбивает с ног всех, на кого Дарси налетит. Прыгните с разбега и нажмите {xb_rb} в воздухе, чтобы ударить ногой в прыжке.	own
-Stand over an enemy you have knocked down, while they are still alive, and press {xb_x} to arrest them. Facing a downed enemy up close, press {xb_rb} to stomp them.	Встаньте над сбитым с ног противником, пока он ещё жив, и нажмите {xb_x}, чтобы задержать его. Стоя вплотную лицом к лежащему противнику, нажмите {xb_rb}, чтобы припечатать его ногой.	own
-With a gun out, fire with {xb_rt}. Darci shoots wherever she is facing; she locks onto people and certain objects near her line of sight so the shot connects. You can fire on the move as well as standing still. {xb_rt} fires one shot from the pistol or shotgun; hold it with the M16 for automatic fire.	Достав оружие, стреляйте нажатием {xb_rt}. Дарси стреляет туда, куда смотрит, и сама наводится на людей и некоторые предметы рядом с линией взгляда, чтобы попасть. Стрелять можно и на ходу, и стоя на месте. {xb_rt} делает один выстрел из пистолета или дробовика; с M16 удерживайте кнопку, чтобы стрелять очередями.	own
-When a gun runs dry the next {xb_rt} reloads a spare magazine instead of firing - press again to shoot. When a weapon is completely out, Darci switches to your best remaining weapon with ammo, or to bare hands if nothing is left. Spare ammo and dropped guns are picked up automatically as you walk over them.	Когда магазин пуст, следующее нажатие {xb_rt} перезаряжает оружие вместо выстрела; нажмите ещё раз, чтобы выстрелить. Когда патроны кончаются совсем, Дарси переключается на лучшее из оставшегося оружия с патронами, а если ничего не осталось - на кулаки. Запасные патроны и брошенное оружие подбираются сами, стоит пройти по ним.	own
-With the grenade selected, dotted lines show where it will land. Press {xb_rt} once to pull the pin - a countdown appears by the grenade icon - and {xb_rt} again to throw it. It goes off when the timer reaches zero, wherever it is - with the right timing you can make it burst in mid-air.	Когда выбрана граната, пунктир показывает, куда она упадёт. Нажмите {xb_rt} один раз, чтобы выдернуть чеку (у значка гранаты пойдёт обратный отсчёт), и ещё раз {xb_rt}, чтобы бросить. Граната взрывается, когда отсчёт доходит до нуля, где бы она ни была; рассчитав время, её можно подорвать прямо в воздухе.	own
-Pick a gun directly on the {xb_dpad}: {xb_dpad_up} pistol, {xb_dpad_left} M16, {xb_dpad_right} shotgun, {xb_dpad_up}+{xb_dpad_right} grenade. {xb_dpad_down} puts a drawn gun away to bare hands, or cycles your melee - fists, bat, knife. To step through every weapon you are carrying, hold {xb_rs_press} and press {xb_dpad_up} or {xb_dpad_down}. A tap of {xb_rs_press} switches to the next weapon.	Оружие выбирается напрямую крестовиной {xb_dpad}: {xb_dpad_up} - пистолет, {xb_dpad_left} - M16, {xb_dpad_right} - дробовик, {xb_dpad_up}+{xb_dpad_right} - граната. {xb_dpad_down} убирает огнестрельное оружие (Дарси остаётся с голыми руками) или переключает ближний бой: кулаки, бита, нож. Чтобы по очереди перебрать всё оружие, что у вас есть, удерживайте {xb_rs_press} и нажимайте {xb_dpad_up} или {xb_dpad_down}. Короткое нажатие {xb_rs_press} переключает на следующее оружие.	own
-Walk up to a car and press {xb_x} to get in; press {xb_x} again to get out. Some cars are locked and will not open. To take a car that already has a driver, stand in front of it and shoot it - the driver may get out, and then you can get in.	Подойдите к машине и нажмите {xb_x}, чтобы сесть в неё; нажмите {xb_x} ещё раз, чтобы выйти. Некоторые машины заперты и не открываются. Чтобы забрать машину, у которой уже есть водитель, встаньте перед ней и выстрелите по ней: водитель может выйти, и тогда машина ваша.	own
-{xb_rt} accelerates and {xb_lt} reverses, which also slows you when you are rolling forward. Steer with the {xb_ls}, and swing the camera around the car with the {xb_rs}. A car blows up once it takes enough damage, so get out before a wreck goes up.	{xb_rt} - газ, {xb_lt} - задний ход; пока машина катится вперёд, он её притормаживает. Рулите с помощью {xb_ls}, а камеру вокруг машины поворачивайте с помощью {xb_rs}. Получив достаточно повреждений, машина взрывается, так что вовремя выбирайтесь из развалюхи.	own
-{xb_lb} is the brake. At speed it bites hard and throws the car into a slide toward the way you are steering - handy for police-style turns. It never reverses; to back up, use {xb_lt}.	{xb_lb} - тормоз. На скорости он схватывает резко и бросает машину в занос в ту сторону, куда вы поворачиваете: так удобно делать полицейские развороты. Задний ход он не включает; чтобы сдать назад, используйте {xb_lt}.	own
-On emergency vehicles - police cars and ambulances - press {xb_y} to switch the siren and beacon on and off.	В машинах экстренных служб (полицейских и скорой помощи) нажмите {xb_y}, чтобы включить или выключить сирену и мигалку.	own
-Hold {xb_x} over a body to search it - a progress bar fills and you may pull out whatever they were carrying, such as a weapon or ammo. Most of the time there is nothing.	Удерживайте {xb_x} над телом, чтобы обыскать его: заполнится шкала, и, может быть, вы найдёте то, что было при нём, например оружие или патроны. Чаще всего там ничего нет.	own
-Press {xb_x} at a wall button to push it - these usually open doors. The round valve handles you find also turn with {xb_x}; some do nothing, others matter in a mission.	Подойдите к кнопке на стене и нажмите {xb_x}, чтобы привести её в действие: обычно такие кнопки открывают двери. Круглые вентили тоже поворачиваются нажатием {xb_x}; одни ничего не делают, другие нужны по заданию.	own
-Press {xb_x} next to a person to hear what they have to say - Darci stops to listen for a moment.	Нажмите {xb_x} рядом с человеком, чтобы узнать, что он скажет: Дарси ненадолго остановится и выслушает его.	own
-Press {xb_x} beside a medkit to use it; Darci only takes it if she is not at full health.	Нажмите {xb_x} рядом с аптечкой, чтобы воспользоваться ею; Дарси возьмёт её, только если здоровье не полное.	own
-Back up to a bench - hold {xb_lb} and push back - and Darci sits down on her own.	Подойдите к скамейке спиной (удерживайте {xb_lb} и задайте направление назад), и Дарси сама сядет.	own
-Jump onto a car with {xb_a} and you can ride on its roof - if someone else is driving, it carries you along as it goes.	Запрыгните на машину нажатием {xb_a}, и можно ехать на крыше: если за рулём кто-то есть, машина повезёт вас с собой.	own
-Some items scattered around the city raise Darci's abilities - just walk over one to grab it. You can also pick up an empty can with {xb_x} and throw it with {xb_rt}, like a grenade.	Некоторые предметы, разбросанные по городу, повышают характеристики Дарси: чтобы взять такой, просто пройдите по нему. Ещё можно подобрать пустую банку нажатием {xb_x} и бросить её нажатием {xb_rt}, как гранату.	own
-{ps_rs} - Look around - rotates the camera.	{ps_rs} - Обзор: поворот камеры.	own
-{ps_start} - Pause.	{ps_start} - Пауза.	own
-{ps_r2} - Attack or shoot.	{ps_r2} - Удар или выстрел.	own
-{ps_r1} - Kick.	{ps_r1} - Удар ногой.	own
-{ps_ls} - Move and run.	{ps_ls} - Движение и бег.	own
-{ps_cross} - Jump.	{ps_cross} - Прыжок.	own
-{ps_circle} - Sprint.	{ps_circle} - Спринт.	own
-{ps_l2} - Slow walk and rolls.	{ps_l2} - Медленный шаг и перекаты.	own
-{ps_square} - Action: get into a car, pick up items, search bodies, arrest, and interact with the world. Switch target in a fight.	{ps_square} - Действие: сесть в машину, подобрать предмет, обыскать тело, задержать, взаимодействовать с окружением. В бою - смена цели.	own
-{ps_triangle} - Stealth.	{ps_triangle} - Скрытное передвижение.	own
-{ps_l1} - Zoom in to look around; back-step while moving.	{ps_l1} - Обзор с приближением; на ходу - пятиться.	own
-{ps_r3} - Switch to the next weapon.	{ps_r3} - Следующее оружие.	own
-{ps_r3}+{ps_dpad_up} / {ps_r3}+{ps_dpad_down} - Cycle through your weapons.	{ps_r3}+{ps_dpad_up} / {ps_r3}+{ps_dpad_down} - Перебор оружия.	own
-{ps_dpad_up} - Pistol.	{ps_dpad_up} - Пистолет.	own
-{ps_dpad_left} - M16.	{ps_dpad_left} - M16.	own
-{ps_dpad_right} - Shotgun.	{ps_dpad_right} - Дробовик.	own
-{ps_dpad_up}+{ps_dpad_right} - Grenade.	{ps_dpad_up}+{ps_dpad_right} - Граната.	own
-{ps_dpad_down} - Put a drawn gun away, or switch melee: fists, bat, knife.	{ps_dpad_down} - Убрать огнестрельное оружие или переключить ближний бой: кулаки, бита, нож.	own
-{ps_r2} - Accelerate.	{ps_r2} - Газ.	own
-{ps_l2} - Reverse.	{ps_l2} - Задний ход.	own
-{ps_ls} - Steering.	{ps_ls} - Повороты.	own
-{ps_l1} - Brake.	{ps_l1} - Тормоз.	own
-{ps_triangle} - Siren.	{ps_triangle} - Сирена.	own
-{ps_square} - Get out of the car.	{ps_square} - Выйти из машины.	own
-Run with the {ps_ls}; hold {ps_circle} while running to sprint.	Для бега используйте {ps_ls}; чтобы перейти на спринт, на бегу удерживайте {ps_circle}.	own
-Hold {ps_l2} to walk slowly and quietly.	Удерживайте {ps_l2}, чтобы идти медленно и тихо.	own
-Hold {ps_l1} and push back to walk backwards while still facing front; pushing forward is ignored.	Удерживайте {ps_l1} и задайте направление назад, чтобы пятиться; вперёд в этом режиме идти нельзя.	own
-Move the {ps_rs} to rotate the camera. Movement is camera-relative: Darci runs in the direction you push relative to the camera, so swinging the camera steers her as she goes. From a standstill, hold {ps_l1} to zoom in for a closer look.	Двигайте {ps_rs}, чтобы поворачивать камеру. Направление задаётся относительно камеры: Дарси бежит туда, куда вы указываете с точки зрения камеры, так что поворот камеры на бегу меняет её курс. Стоя на месте, удерживайте {ps_l1}, чтобы приблизить камеру и осмотреться.	own
-Tap {ps_cross} to jump, on the spot or along your run. Jump while backing away to do a backflip.	Нажмите {ps_cross}, чтобы прыгнуть - на месте или с разбега. Если прыгнуть, пятясь, Дарси сделает сальто назад.	own
-Jump at a ledge to grab on if you reach it; tap {ps_cross} again to climb up, or edge left and right while hanging.	Прыгните к уступу - если достанете, Дарси за него ухватится; нажмите {ps_cross} ещё раз, чтобы забраться наверх, или перемещайтесь влево и вправо, пока она висит.	own
-To climb up, just walk into a ladder. To climb down, walk up to it and press {ps_square}. Once on, push forward or back to go up or down.	Чтобы подняться по лестнице, просто идите прямо на неё. Чтобы спуститься, подойдите к ней и нажмите {ps_square}. На лестнице задайте направление вперёд или назад, чтобы лезть вверх или вниз.	own
-While moving, tap {ps_l2} with a direction to roll that way.	На ходу удерживайте направление и нажмите {ps_l2}, чтобы сделать перекат в ту сторону.	own
-From a standstill, hold {ps_triangle} to crouch; then move to crawl on all fours and stay out of sight.	Стоя на месте, удерживайте {ps_triangle}, чтобы присесть; затем двигайтесь, чтобы ползти на четвереньках и не попадаться на глаза.	own
-Press {ps_square} against a wall to flatten against it and edge along, left or right.	Нажмите {ps_square} у стены, чтобы прижаться к ней и двигаться вдоль неё влево или вправо.	own
-Darci drops into a fighting stance by herself whenever a close fight starts. In it she stays focused on one enemy - switch target with {ps_square}. You can't just run out of a fight: roll to break away - any roll drops the stance, and in a fight you can roll with {ps_l2} or {ps_cross} as long as you hold a direction. Drawing a gun mid-fight also drops the stance (a bat or knife does not).	Как только начинается ближний бой, Дарси сама встаёт в боевую стойку. В стойке она сосредоточена на одном противнике; цель меняется нажатием {ps_square}. Просто убежать из драки не получится: чтобы вырваться, сделайте перекат. Любой перекат сбрасывает стойку, а в бою перекат выполняется нажатием {ps_l2} или {ps_cross}, если при этом удерживать направление. Если в драке достать огнестрельное оружие, стойка тоже сбрасывается (бита или нож её не сбрасывают).	own
-Attack with {ps_r2} (hands) or {ps_r1} (feet). Time the next press near the end of each swing, or alternate the two, to chain a combo. In the stance, hold a direction with {ps_r1} to kick that way. A bat or knife attacks with {ps_r2}, and you can still kick.	Бейте {ps_r2} (руками) или {ps_r1} (ногами). Нажимайте следующую кнопку ближе к концу замаха или чередуйте их, чтобы провести комбинацию. В стойке удерживайте направление и нажмите {ps_r1}, чтобы ударить ногой в ту сторону. С битой или ножом атака - {ps_r2}, а бить ногами по-прежнему можно.	own
-Press {ps_r2} while moving into an enemy right in front of you to grab them. From the hold, {ps_r2} throws them down to the ground, or {ps_r1} knees them, up to twice if you are quick. Darci then lets go.	Нажмите {ps_r2}, двигаясь на противника прямо перед собой, чтобы схватить его. Из захвата {ps_r2} - бросок на землю, а {ps_r1} - удар коленом, до двух раз, если успеете. После этого Дарси отпускает противника.	own
-Press {ps_r1} while running for a sliding kick that knocks down anyone you slide into. Jump while running and press {ps_r1} in the air for a flying kick.	Нажмите {ps_r1} на бегу, чтобы сделать подкат: он сбивает с ног всех, на кого Дарси налетит. Прыгните с разбега и нажмите {ps_r1} в воздухе, чтобы ударить ногой в прыжке.	own
-Stand over an enemy you have knocked down, while they are still alive, and press {ps_square} to arrest them. Facing a downed enemy up close, press {ps_r1} to stomp them.	Встаньте над сбитым с ног противником, пока он ещё жив, и нажмите {ps_square}, чтобы задержать его. Стоя вплотную лицом к лежащему противнику, нажмите {ps_r1}, чтобы припечатать его ногой.	own
-With a gun out, fire with {ps_r2}. Darci shoots wherever she is facing; she locks onto people and certain objects near her line of sight so the shot connects. You can fire on the move as well as standing still. {ps_r2} fires one shot from the pistol or shotgun; hold it with the M16 for automatic fire.	Достав оружие, стреляйте нажатием {ps_r2}. Дарси стреляет туда, куда смотрит, и сама наводится на людей и некоторые предметы рядом с линией взгляда, чтобы попасть. Стрелять можно и на ходу, и стоя на месте. {ps_r2} делает один выстрел из пистолета или дробовика; с M16 удерживайте кнопку, чтобы стрелять очередями.	own
-When a gun runs dry the next {ps_r2} reloads a spare magazine instead of firing - press again to shoot. When a weapon is completely out, Darci switches to your best remaining weapon with ammo, or to bare hands if nothing is left. Spare ammo and dropped guns are picked up automatically as you walk over them.	Когда магазин пуст, следующее нажатие {ps_r2} перезаряжает оружие вместо выстрела; нажмите ещё раз, чтобы выстрелить. Когда патроны кончаются совсем, Дарси переключается на лучшее из оставшегося оружия с патронами, а если ничего не осталось - на кулаки. Запасные патроны и брошенное оружие подбираются сами, стоит пройти по ним.	own
-With the grenade selected, dotted lines show where it will land. Press {ps_r2} once to pull the pin - a countdown appears by the grenade icon - and {ps_r2} again to throw it. It goes off when the timer reaches zero, wherever it is - with the right timing you can make it burst in mid-air.	Когда выбрана граната, пунктир показывает, куда она упадёт. Нажмите {ps_r2} один раз, чтобы выдернуть чеку (у значка гранаты пойдёт обратный отсчёт), и ещё раз {ps_r2}, чтобы бросить. Граната взрывается, когда отсчёт доходит до нуля, где бы она ни была; рассчитав время, её можно подорвать прямо в воздухе.	own
-Pick a gun directly on the {ps_dpad}: {ps_dpad_up} pistol, {ps_dpad_left} M16, {ps_dpad_right} shotgun, {ps_dpad_up}+{ps_dpad_right} grenade. {ps_dpad_down} puts a drawn gun away to bare hands, or cycles your melee - fists, bat, knife. To step through every weapon you are carrying, hold {ps_r3} and press {ps_dpad_up} or {ps_dpad_down}. A tap of {ps_r3} switches to the next weapon.	Оружие выбирается напрямую крестовиной {ps_dpad}: {ps_dpad_up} - пистолет, {ps_dpad_left} - M16, {ps_dpad_right} - дробовик, {ps_dpad_up}+{ps_dpad_right} - граната. {ps_dpad_down} убирает огнестрельное оружие (Дарси остаётся с голыми руками) или переключает ближний бой: кулаки, бита, нож. Чтобы по очереди перебрать всё оружие, что у вас есть, удерживайте {ps_r3} и нажимайте {ps_dpad_up} или {ps_dpad_down}. Короткое нажатие {ps_r3} переключает на следующее оружие.	own
-Walk up to a car and press {ps_square} to get in; press {ps_square} again to get out. Some cars are locked and will not open. To take a car that already has a driver, stand in front of it and shoot it - the driver may get out, and then you can get in.	Подойдите к машине и нажмите {ps_square}, чтобы сесть в неё; нажмите {ps_square} ещё раз, чтобы выйти. Некоторые машины заперты и не открываются. Чтобы забрать машину, у которой уже есть водитель, встаньте перед ней и выстрелите по ней: водитель может выйти, и тогда машина ваша.	own
-{ps_r2} accelerates and {ps_l2} reverses, which also slows you when you are rolling forward. Steer with the {ps_ls}, and swing the camera around the car with the {ps_rs}. A car blows up once it takes enough damage, so get out before a wreck goes up.	{ps_r2} - газ, {ps_l2} - задний ход; пока машина катится вперёд, он её притормаживает. Рулите с помощью {ps_ls}, а камеру вокруг машины поворачивайте с помощью {ps_rs}. Получив достаточно повреждений, машина взрывается, так что вовремя выбирайтесь из развалюхи.	own
-{ps_l1} is the brake. At speed it bites hard and throws the car into a slide toward the way you are steering - handy for police-style turns. It never reverses; to back up, use {ps_l2}.	{ps_l1} - тормоз. На скорости он схватывает резко и бросает машину в занос в ту сторону, куда вы поворачиваете: так удобно делать полицейские развороты. Задний ход он не включает; чтобы сдать назад, используйте {ps_l2}.	own
-On emergency vehicles - police cars and ambulances - press {ps_triangle} to switch the siren and beacon on and off.	В машинах экстренных служб (полицейских и скорой помощи) нажмите {ps_triangle}, чтобы включить или выключить сирену и мигалку.	own
-Hold {ps_square} over a body to search it - a progress bar fills and you may pull out whatever they were carrying, such as a weapon or ammo. Most of the time there is nothing.	Удерживайте {ps_square} над телом, чтобы обыскать его: заполнится шкала, и, может быть, вы найдёте то, что было при нём, например оружие или патроны. Чаще всего там ничего нет.	own
-Press {ps_square} at a wall button to push it - these usually open doors. The round valve handles you find also turn with {ps_square}; some do nothing, others matter in a mission.	Подойдите к кнопке на стене и нажмите {ps_square}, чтобы привести её в действие: обычно такие кнопки открывают двери. Круглые вентили тоже поворачиваются нажатием {ps_square}; одни ничего не делают, другие нужны по заданию.	own
-Press {ps_square} next to a person to hear what they have to say - Darci stops to listen for a moment.	Нажмите {ps_square} рядом с человеком, чтобы узнать, что он скажет: Дарси ненадолго остановится и выслушает его.	own
-Press {ps_square} beside a medkit to use it; Darci only takes it if she is not at full health.	Нажмите {ps_square} рядом с аптечкой, чтобы воспользоваться ею; Дарси возьмёт её, только если здоровье не полное.	own
-Back up to a bench - hold {ps_l1} and push back - and Darci sits down on her own.	Подойдите к скамейке спиной (удерживайте {ps_l1} и задайте направление назад), и Дарси сама сядет.	own
-Jump onto a car with {ps_cross} and you can ride on its roof - if someone else is driving, it carries you along as it goes.	Запрыгните на машину нажатием {ps_cross}, и можно ехать на крыше: если за рулём кто-то есть, машина повезёт вас с собой.	own
-Some items scattered around the city raise Darci's abilities - just walk over one to grab it. You can also pick up an empty can with {ps_square} and throw it with {ps_r2}, like a grenade.	Некоторые предметы, разбросанные по городу, повышают характеристики Дарси: чтобы взять такой, просто пройдите по нему. Ещё можно подобрать пустую банку нажатием {ps_square} и бросить её нажатием {ps_r2}, как гранату.	own
 Achievements	Достижения	own
 ACHIEVEMENT UNLOCKED	ДОСТИЖЕНИЕ ПОЛУЧЕНО	own
 CHEATS ACTIVE - ACHIEVEMENTS PAUSED	ЧИТЫ АКТИВНЫ — ДОСТИЖЕНИЯ НА ПАУЗЕ	own
@@ -562,6 +361,238 @@ Supervisory Review	Начальство не оценило	own
 Practice your arrests on the instructor. That's what he's here for.	Отработай задержание на инструкторе. Он ведь для этого здесь.	own
 Hot Potato	Горячая картошка	own
 Instructions: pull pin, throw. You skipped step two.	Инструкция: выдернуть чеку, бросить. Второй пункт ты пропустил.	own
+Let the World Wait	И пусть весь мир подождёт	own
+Take a quiet breather while everything around you burns.	Спокойно передохнуть, пока весь мир рушится.	own
+Airborne Assault	Удар с воздуха	own
+Take down an enemy with a flying kick.	Сбей врага ударом ноги в прыжке.	own
+Video	Видео	own
+Graphics	Графика	own
+Controls	Управление	own
+Audio	Звук	own
+Game	Игра	own
+Display Mode	Режим экрана	own
+Resolution	Разрешение	own
+Render Scale	Масштаб рендера	own
+Field of View	Угол обзора (FOV)	own
+Aspect Ratio Limit	Лимит соотношения	own
+FPS Limit	Лимит FPS	own
+VSync	Вертикальная синхр.	own
+Antialiasing (FXAA)	Сглаживание (FXAA)	own
+CRT Effect	Эффект ЭЛТ (CRT)	own
+Shadows	Тени	own
+Moon Reflection	Отражение луны	own
+People Reflection	Отражение людей	own
+Puddles	Лужи	own
+Rain	Дождь	own
+Mist	Туман	own
+Stars	Звёзды	own
+Skyline	Горизонт города	own
+Dirt & Debris	Мусор и листья	own
+Wall Crinkles	Рельеф стен	own
+Texture Filtering	Фильтрация текстур	own
+Control Scheme	Схема управления	own
+Key Bindings...	Назначение клавиш...	own
+Mouse Sensitivity	Чувствит. мыши	own
+Mouse Invert Y	Инверсия мыши по Y	own
+Gamepad Sensitivity	Чувствит. геймпада	own
+Gamepad Invert Y	Инверсия геймпада Y	own
+Gamepad Stick Deadzone	Мёртвая зона стика	own
+Gamepad Menu Deadzone	Мёртвая зона в меню	own
+SFX Volume	Громкость эффектов	own
+Ambient Volume	Громкость фона	own
+Music Volume	Громкость музыки	own
+Scanner Tracking	Вращение радара	own
+Intro Movies	Вступительные ролики	own
+About...	О проекте...	own
+GitHub	GitHub	own
+Boosty	Boosty	own
+YouTube	YouTube	own
+OpenChaos (UltimaBeaR)	OpenChaos (UltimaBeaR)	own
+Original Source (Mike Diskett)	Исходники 1999 (Майк Дискетт)	own
+Source code, releases, and our other classic game projects.	Исходный код, релизы и другие наши проекты по классическим играм.	own
+Support our game restoration work and follow devlogs.	Поддержать восстановление старых игр и следить за девлогами.	own
+Videos, devlogs, and comparisons of our restorations.	Видео, девлоги и сравнения наших реставраций.	own
+OpenChaos upstream engine modernization by UltimaBeaR.	Основной порт движка OpenChaos от UltimaBeaR.	own
+Original 1999 MuckyFoot Productions Urban Chaos source release.	Открытые исходники оригинальной Urban Chaos (1999, MuckyFoot).	own
+Available in Main Menu only (requires restart).	Доступно только в главном меню (требуется перезапуск).	own
+Borderless uses desktop resolution (use Render Scale).	В режиме без рамки используется разрешение рабочего стола.	own
+Modern control scheme only (Classic is keyboard-only).	Только для современного управления (классика без мыши).	own
+Borderless for screenshots & live capture. Applies on restart.	Без рамки для скриншотов и захвата экрана. После перезапуска.	own
+Borderless, exclusive Fullscreen, or Windowed mode. Applies on restart.	Без рамки, полный экран или оконный режим. После перезапуска.	own
+Hardware display mode used in Fullscreen. Applies on restart.	Видеорежим монитора для полного экрана. После перезапуска.	own
+Window size used in Windowed mode. Applies on restart.	Размер окна в оконном режиме. После перезапуска.	own
+Internal 3D resolution scale (25%-100%). Applies live.	Внутренний масштаб 3D-рендера (25%-100%). Применяется сразу.	own
+Camera field of view multiplier (0.75x-1.40x, default 1.00x). Applies live.	Множитель угла обзора в игре (0.75x-1.40x, база 1.00x). Сразу.	own
+Remove the 18:9 ultrawide aspect cap for wider monitors. Applies live.	Снять лимит 18:9 для ультрашироких мониторов. Применяется сразу.	own
+Frame rate cap (30-300 or Unlimited). Applies immediately.	Ограничение частоты кадров (30-300 или без лимита). Сразу.	own
+Synchronize frame presentation with display refresh rate.	Синхронизация вывода кадров с частотой обновления монитора.	own
+Post-process FXAA edge smoothing on the 3D scene.	Пост-обработка FXAA для сглаживания краёв 3D-сцены.	own
+Retro CRT scanline and curvature post-processing filter.	Ретро-фильтр ЭЛТ-экрана со строками и кривизной.	own
+Dynamic shadows under characters and objects.	Динамические тени под персонажами и объектами.	own
+Moonlight reflection rendered on water surfaces.	Отражение лунного света на поверхности воды.	own
+Character reflections rendered in puddles and water.	Отражения персонажей в лужах и на воде.	own
+Reflective rain puddles on city streets.	Отражающие дождевые лужи на улицах города.	own
+Falling rain weather particles.	Падающие капли дождя.	own
+Atmospheric street mist and fog effects.	Атмосферный уличный туман и дымка.	own
+Night sky starfield.	Звёзды на ночном небе.	own
+Distant city skyline backdrop.	Силуэты дальних зданий на горизонте.	own
+Blowing leaves, papers, and street debris.	Летящие листья, газеты и уличный мусор.	own
+3D geometric relief detail on building facades.	Объёмный геометрический рельеф на фасадах зданий.	own
+Bilinear texture smoothing or sharp Nearest pixel filtering.	Билинейное сглаживание текстур или чёткие пиксели (Nearest).	own
+Classic 1999 keyboard-only tank controls. Gamepad still uses Modern controls.	Классика 1999 только с клавиатуры. Геймпад работает по-современному.	own
+Modern camera-relative WASD + mouse controls. Applies live.	Современное управление WASD + мышь от камеры. Применяется сразу.	own
+View and rebind Classic 1999 keyboard controls.	Просмотр и настройка классических клавиш 1999 года.	own
+View and rebind keyboard & mouse controls for the active scheme.	Просмотр и переназначение клавиш и мыши для активной схемы.	own
+Mouse camera orbit speed (0%-100%). Applies live.	Скорость вращения камеры мышью (0%-100%). Применяется сразу.	own
+Invert vertical mouse camera pitch.	Инвертировать вертикальный обзор мышью.	own
+Right-stick camera orbit speed (0%-100%). Applies live.	Скорость вращения камеры правым стиком (0%-100%). Сразу.	own
+Invert vertical right-stick camera pitch.	Инвертировать вертикальный обзор правым стиком.	own
+Gameplay analog stick deadzone (0%-50%). Increase to reduce drift.	Мёртвая зона стика в игре (0%-50%). Увеличьте при дрифте.	own
+Menu navigation stick deadzone (10%-50%). Applies live.	Мёртвая зона стика для навигации в меню (10%-50%). Сразу.	own
+Sound effects volume (0%-100%). Updates live.	Громкость звуковых эффектов (0%-100%). Применяется сразу.	own
+City ambience and weather volume (0%-100%). Updates live.	Громкость звуков города и погоды (0%-100%). Применяется сразу.	own
+Background music volume (0%-100%). Updates live.	Громкость фоновой музыки (0%-100%). Применяется сразу.	own
+Orient the HUD radar relative to the Camera or Character.	Ориентация радара относительно камеры или персонажа.	own
+Play intro and campaign movies automatically.	Автоматически воспроизводить вступительные и сюжетные ролики.	own
+Select language mod. Applies on restart.	Выбор мода локализации. Применяется после перезапуска.	own
+Version info, project links, and credits.	Версия игры, ссылки на наши проекты и авторы.	own
+On	Вкл	own
+Off	Выкл	own
+Borderless	Без рамки	own
+Borderless (Live)	Без рамки (Live)	own
+Fullscreen	Полный экран	own
+Windowed	Оконный	own
+Native Desktop	Как рабочий стол	own
+18:9 Cap	Лимит 18:9	own
+Unlimited	Без лимита	own
+FPS	FPS	own
+Bilinear	Билинейная	own
+Nearest	Пиксельная	own
+Classic	Классика	own
+Modern	Современное	own
+Edit >	Настроить >	own
+Character	Персонаж	own
+Camera	Камера	own
+Open >	Открыть >	own
+Key cannot be bound.	Эту клавишу нельзя назначить.	own
+Swapped with	Обмен с	own
+F1 is reserved and cannot be bound.	F1 зарезервирована и не назначается.	own
+Keyboard only in Classic mode.	В классическом режиме только клавиатура.	own
+Bindings reset to defaults.	Клавиши сброшены по умолчанию.	own
+Opened in browser	Открыто в браузере	own
+Could not open browser	Не удалось открыть браузер	own
+SETTINGS	НАСТРОЙКИ	own
+KEY BINDINGS: CLASSIC (1999)	КЛАВИШИ: КЛАССИКА (1999)	own
+KEY BINDINGS: MODERN	КЛАВИШИ: СОВРЕМЕННОЕ	own
+Gamepad always uses Modern controls	Геймпад всегда работает по-современному	own
+ACTION	ДЕЙСТВИЕ	own
+KEY	КЛАВИША	own
+KEY / MOUSE	КЛАВ. / МЫШЬ	own
+GAMEPAD	ГЕЙМПАД	own
+PRESS KEY...	НАЖМИТЕ...	own
+Reset to Defaults	Сбросить по умолчанию	own
+Restore all Classic 1999 key bindings to their default values.	Вернуть все клавиши классического режима 1999 года по умолчанию.	own
+Restore all Modern key bindings to their default values.	Вернуть все клавиши современного управления по умолчанию.	own
+Press a key (Esc to cancel)	Нажмите клавишу (Esc - отмена)	own
+Press key or mouse button (Esc to cancel)	Нажмите клавишу или кнопку мыши (Esc - отмена)	own
+PRESS ANY KEY TO BIND  ESC: CANCEL	НАЖМИТЕ КЛАВИШУ  ESC: ОТМЕНА	own
+PRESS ANY KEY OR MOUSE BUTTON TO BIND  ESC: CANCEL	НАЖМИТЕ КЛАВИШУ ИЛИ КНОПКУ МЫШИ  ESC: ОТМЕНА	own
+UP/DOWN: SELECT  ENTER: REBIND  ESC: BACK	ВВЕРХ/ВНИЗ: ВЫБОР  ENTER: НАЗНАЧИТЬ  ESC: НАЗАД	own
+ABOUT	О ПРОЕКТЕ	own
+We restore classic games.	Мы восстанавливаем старые игры.	own
+If you want to see what else we make or support the project, here are our links:	Если хотите посмотреть, что мы ещё делаем, или поддержать, вот наши ссылки:	own
+Based on:	На основе:	own
+UP/DOWN: SELECT  ENTER: OPEN LINK  ESC: BACK	ВВЕРХ/ВНИЗ: ВЫБОР  ENTER: ОТКРЫТЬ  ESC: НАЗАД	own
+Apply & Restart	Применить и перезапустить	own
+[Restart]	[Перезапуск]	own
+Use Left/Right or Q/E (LB/RB) to switch category tabs.	Влево/Вправо или Q/E (LB/RB) для переключения вкладок.	own
+Press Enter to save display/language changes and restart.	Нажмите Enter, чтобы сохранить настройки и перезапустить игру.	own
+Restart required for highlighted changes	Для отмеченных настроек нужен перезапуск	own
+UP/DOWN: SELECT  LEFT/RIGHT: CHANGE  Q/E: TABS  ESC: APPLY/DISCARD	ВВЕРХ/ВНИЗ: ВЫБОР  ВЛЕВО/ВПРАВО: ИЗМ.  Q/E: ВКЛАДКИ  ESC: ПРИМЕНИТЬ	own
+UP/DOWN: SELECT  LEFT/RIGHT: CHANGE  Q/E: TABS  ESC: BACK	ВВЕРХ/ВНИЗ: ВЫБОР  ВЛЕВО/ВПРАВО: ИЗМ.  Q/E: ВКЛАДКИ  ESC: НАЗАД	own
+RESTART REQUIRED	НУЖЕН ПЕРЕЗАПУСК	own
+Apply display or language changes and restart the game?	Применить настройки экрана или языка и перезапустить игру?	own
+Discard & Back	Отменить и назад	own
+Move Forward	Вперёд	own
+Move Backward	Назад	own
+Move Left	Влево	own
+Move Right	Вправо	own
+Jump	Прыжок	own
+Sprint	Спринт	own
+Stealth / Crouch	Стелс / Присед	own
+Use / Interact	Действие	own
+Slow Walk / Roll	Тихий шаг / Кувырок	own
+Zoom / Back-step	Обзор / Шаг назад	own
+Punch / Shoot	Удар / Стрельба	own
+Kick	Пинок	own
+Next Weapon	След. оружие	own
+Pistol	Пистолет	own
+M16	M16	own
+Shotgun	Дробовик	own
+Grenade	Граната	own
+Melee / Holster	Ближний бой / Убрать	own
+Accelerate	Газ	own
+Reverse	Задний ход	own
+Steer Left	Руль влево	own
+Steer Right	Руль вправо	own
+Brake / Handbrake	Тормоз / Ручник	own
+Siren	Сирена	own
+Run forward (camera-relative).	Бег вперёд (относительно камеры).	own
+Run backward (camera-relative).	Бег назад (относительно камеры).	own
+Run left (camera-relative).	Бег влево (относительно камеры).	own
+Run right (camera-relative).	Бег вправо (относительно камеры).	own
+Jump, grab ledges, or backflip while backing away.	Прыжок, захват карнизов или сальто назад при отходе.	own
+Hold while running to sprint.	Удерживайте во время бега для ускорения.	own
+Hold from standstill to crouch and crawl.	Удерживайте стоя, чтобы присесть и ползти.	own
+Enter/exit car, pick up, arrest, search (hold), wall hug, switch fight target.	Машина, подбор, арест, обыск (удерж.), стена, смена цели.	own
+Hold to walk quietly; tap while moving to roll (exits fighting stance).	Удерживайте для тихого шага; нажмите в движении для кувырка.	own
+Hold still to zoom; hold + back to walk backwards.	Удерживайте стоя для зума; удерж. + назад - ходьба спиной.	own
+Punch, grapple, fire weapon, or pull pin & throw grenade.	Удар, захват, выстрел или бросок гранаты.	own
+Kick, sliding kick while running, flying kick in mid-air, or stomp.	Пинок, подкат на бегу, удар в прыжке или добивание.	own
+Switch to next carried weapon (Mouse Wheel also scrolls weapons).	Следующее оружие (колёсико мыши тоже листает оружие).	own
+Draw Pistol directly.	Быстро достать пистолет.	own
+Draw M16 rifle directly.	Быстро достать винтовку M16.	own
+Draw Shotgun directly.	Быстро достать дробовик.	own
+Equip Grenade directly.	Быстро выбрать гранату.	own
+Holster gun or cycle fists, bat, and knife.	Убрать ствол или переключить кулаки, биту и нож.	own
+Drive forward.	Ехать вперёд.	own
+Slow down and reverse.	Притормозить и сдать назад.	own
+Steer vehicle left.	Повернуть машину влево.	own
+Steer vehicle right.	Повернуть машину вправо.	own
+Hard brake / handbrake slide turn.	Резкий тормоз / разворот с ручником.	own
+Toggle emergency siren and beacon on police cars / ambulances.	Включить/выключить сирену и мигалку на спецтранспорте.	own
+Turn Left	Поворот влево	own
+Turn Right	Поворот вправо	own
+Punch / Shoot / Gas	Удар / Огонь / Газ	own
+Kick / Brake & Reverse	Пинок / Тормоз и реверс	own
+Action (Use / Sprint / Crouch)	Действие / Спринт / Присед	own
+Jump / Roll / Siren	Прыжок / Кувырок / Сирена	own
+Inventory / Next Weapon	Инвентарь / Оружие	own
+First-Person Look	Обзор от 1-го лица	own
+Camera Behind	Камера за спину	own
+Camera Left	Камера влево	own
+Camera Right	Камера вправо	own
+Camera View 1	Ракурс камеры 1	own
+Camera View 2	Ракурс камеры 2	own
+Camera View 3	Ракурс камеры 3	own
+Run forward; accelerate in vehicle; look up in 1st-person.	Бег вперёд; газ в машине; взгляд вверх от 1-го лица.	own
+Walk backward; brake & reverse in vehicle; duck in fight; look down.	Шаг назад; тормоз/реверс; уклон в бою; взгляд вниз.	own
+Turn Darci left; steer left in vehicle; turn left in 1st-person.	Поворот влево; руль влево в машине; обзор влево.	own
+Turn Darci right; steer right in vehicle; turn right in 1st-person.	Поворот вправо; руль вправо в машине; обзор вправо.	own
+Punch, grapple, shoot, throw; also accelerates in a vehicle.	Удар, захват, стрельба, бросок; также газ в машине.	own
+Kick, slide, flying kick, stomp; also brakes and reverses in a vehicle.	Пинок, подкат, удар в прыжке, добивание; тормоз/реверс.	own
+Interact / enter-exit car / arrest; hold running to sprint; hold still to crouch.	Взаимодействие, машина, арест; на бегу - спринт; стоя - присед.	own
+Jump, side roll (Left/Right+Jump), backflip (Down+Jump); siren in vehicle.	Прыжок, кувырок (Влево/Вправо+Прыжок), сальто назад; сирена.	own
+Draw best weapon when unarmed; cycle carried weapons and fists.	Достать лучшее оружие; перебор оружия и кулаков.	own
+Hold to look around in 1st-person with direction keys (Punch fires).	Удерживайте для обзора от 1-го лица стрелками (Удар стреляет).	own
+Snap camera behind Darci.	Вернуть камеру за спину Дарси.	own
+Rotate camera left.	Повернуть камеру влево.	own
+Rotate camera right.	Повернуть камеру вправо.	own
+Close / low camera preset.	Ближний / низкий ракурс камеры.	own
+Medium camera preset.	Средний ракурс камеры.	own
+High / wide camera preset.	Высокий / широкий ракурс камеры.	own
+IN VEHICLE	В МАШИНЕ	own
+CLASSIC CONTROLS (1999)	КЛАССИЧЕСКОЕ УПРАВЛЕНИЕ (1999)	own
 STOP THE CLOCK! 	ВРЕМЯ СТОП!	ucm
 Okay Stern, this is your physical! I want you to negotiate the assault course within the time limit! 	Так, Стерн, сдаёшь физподготовку! Пройди полосу препятствий и уложись по времени!	ucm
 ...for this test, you will be restricted to the course track, you will NOT be allowed to take shortcuts. 	...на этом зачёте бежишь только по трассе. Срезать НЕЛЬЗЯ.	ucm

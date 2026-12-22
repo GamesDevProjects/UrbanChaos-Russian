@@ -2,7 +2,7 @@
 
 > Я **@!!ex**, 20 лет в геймдеве. Сейчас занимаюсь восстановлением старых игр. Перед вами один из таких проектов.
 >
-> Если интересно помочь, следить за работой или поддержать: [YouTube](https://www.youtube.com/@ggamesdev) · [VK](https://vk.com/gamesdev_ab) · [Boosty](https://boosty.to/gamesdev) · [Все проекты на GitHub](https://github.com/GamesDevProjects)
+> Если интересно помочь, следить за работой или поддержать: [YouTube](https://www.youtube.com/@basovav) · [VK](https://vk.com/gamesdev_ab) · [Boosty](https://boosty.to/gamesdev) · [Все проекты на GitHub](https://github.com/GamesDevProjects)
 
 Полный русский перевод и озвучка Urban Chaos (1999) для [OpenChaos](https://github.com/UltimaBeaR/OpenChaos), открытого порта игры на современные системы.
 
@@ -33,7 +33,7 @@ git clone https://github.com/GamesDevProjects/UrbanChaos-Russian.git russian
 
 Обновление — `git pull` в папке `russian`.
 
-Дальше в игре: **Options → Language → RUSSIAN**, затем выберите **Apply and restart** — игра сама перезапустится уже на русском.
+Дальше в игре: **Options → Game → Language → RUSSIAN**, затем выберите **Apply & Restart** — игра сама перезапустится уже на русском.
 
 Текст меняется только после рестарта миссии: загрузка из сохранения покажет старый текст.
 
@@ -45,7 +45,7 @@ git clone https://github.com/GamesDevProjects/UrbanChaos-Russian.git russian
 
 Перевод и озвучка сделаны с нуля, без использования старых пиратских переводов. Голоса созданы в ElevenLabs. Звук оригинала мод не содержит.
 
-Сделано проектом GamesDev. Поддержать работу: https://boosty.to/gamesdev
+Сделано проектом Basov Works. Поддержать работу: https://boosty.to/gamesdev
 
 ## Лицензия
 
@@ -56,6 +56,6 @@ git clone https://github.com/GamesDevProjects/UrbanChaos-Russian.git russian
 
 ---
 
-*English:* a complete Russian translation and voice-over of Urban Chaos for OpenChaos. You need your own copy of the game and an OpenChaos build with localization support (https://github.com/GamesDevProjects/OpenChaos/releases/latest). Clone or unpack this repository into `localizations/russian`, then choose RUSSIAN under Options → Language and confirm Apply and restart.
+*English:* a complete Russian translation and voice-over of Urban Chaos for OpenChaos. You need your own copy of the game and an OpenChaos build with localization support (https://github.com/GamesDevProjects/OpenChaos/releases/latest). Clone or unpack this repository into `localizations/russian`, then choose RUSSIAN under Options → Game → Language and confirm Apply & Restart.
 
 *License:* the translation (`strings.tsv`) and voice-over (`voice/`) are licensed under [CC BY-NC-SA 4.0](LICENSE); fonts are licensed under SIL OFL 1.1 (`LICENSE-fonts/`). For commercial licensing inquiries, contact alexander@basov.link. By submitting a pull request to this repository, you agree that your contribution is licensed under CC BY-NC-SA 4.0 and grant the repository owner a perpetual, non-exclusive license to use, modify, and distribute it, including for commercial purposes and under separate license terms.
